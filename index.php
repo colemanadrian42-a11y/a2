@@ -1,66 +1,971 @@
-<!DOCTYPE html>
-<html lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" class="no-js">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Panfryx | Sear Timer, Cooking Oil Matcher &amp; Pan Cooking Guides</title>
-<meta name="description" content="Panfryx is an independent guide to pan cooking, with a sear timer, a cooking oil matcher and guides to pan-frying and stir-frying at home.">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://panfryx.com/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Panfryx">
-<meta property="og:title" content="Panfryx | Sear Timer, Cooking Oil Matcher &amp; Pan Cooking Guides"><meta property="og:description" content="Panfryx is an independent guide to pan cooking, with a sear timer, a cooking oil matcher and guides to pan-frying and stir-frying at home.">
-<meta property="og:url" content="https://panfryx.com/"><meta property="og:image" content="https://images.unsplash.com/photo-1601226809600-3f43ad5356cf?auto=format&fit=crop&w=1200&q=75">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#1B1B1F">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 40'%3E%3Cellipse cx='18' cy='24' rx='15' ry='10' fill='%231B1B1F' stroke='%23FF6B1A' stroke-width='3'/%3E%3Cpath d='M32 22h11' stroke='%23FF6B1A' stroke-width='4'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=M+PLUS+1:wght@400;700&family=Gamja+Flower&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
-<script>document.documentElement.classList.add("js")</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "Panfryx", "url": "https://panfryx.com", "email": "hello@panfryx.com", "telephone": "+1-888-777-5845", "address": {"@type": "PostalAddress", "streetAddress": "181 Mercer Street", "addressLocality": "New York", "addressRegion": "NY", "postalCode": "10012", "addressCountry": "US"}}, {"@type": "WebSite", "name": "Panfryx", "url": "https://panfryx.com"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know the pan is hot enough?", "acceptedAnswer": {"@type": "Answer", "text": "Flick a drop of water into the dry pan: if it dances and skitters, it is ready. For oil, look for a gentle shimmer and the first thin wisp of smoke."}}, {"@type": "Question", "name": "Why does food stick to my pan?", "acceptedAnswer": {"@type": "Answer", "text": "Usually the pan was not hot enough, there was too little fat, or the food was moved too soon. Let it sear; it releases naturally when a crust forms."}}, {"@type": "Question", "name": "Should I crowd the pan?", "acceptedAnswer": {"@type": "Answer", "text": "No. Too much food drops the temperature and it steams instead of browning. Cook in batches and leave space between each piece."}}, {"@type": "Question", "name": "Which pan is best for searing?", "acceptedAnswer": {"@type": "Answer", "text": "Cast iron and heavy stainless steel hold heat well and give the deepest crust. Non-stick pans are best for eggs and delicate fish at moderate heat."}}]}]}</script>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="cache-control" content="max-age=3600">
+
+    <title>Contact - Support</title>
+
+    <link rel="stylesheet" href="css/kTa00i9n5NV8.html" type="text/css">
+    <link rel="stylesheet" type="text/css" href="_families%253Dsf%20pro%252Cv1_7csf%20pro%20icons%252Cv1html.html">
+ <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2DMKRPGVF0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-2DMKRPGVF0');
+</script>
+
+<script async src="https://analytics.gettrackdata.one/js/pa-lAPncCfVw1ez-w4iy_WiO.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
 </head>
-<body class="">
-<a class="skip" href="#main">Skip to content</a><div id="prog" aria-hidden="true"></div>
-<header class="pf-hd"><div class="pf-w pf-hd-in"><a class="logo" href="./" aria-label="Panfryx home"><svg viewBox="0 0 44 40" aria-hidden="true"><ellipse cx="18" cy="24" rx="15" ry="10" fill="#1B1B1F" stroke="#FF6B1A" stroke-width="2.4"/><path d="M32 22h11" stroke="#FF6B1A" stroke-width="4" stroke-linecap="round"/><path class="pff" d="M12 12c0-4 4-5 3-10 4 3 6 7 3 11M20 13c0-3 3-4 2-7 3 2 4 5 2 8" fill="none" stroke="#FFC93C" stroke-width="2" stroke-linecap="round"/></svg><span>Panfryx</span></a><nav id="nav" aria-label="Main navigation"><ul><li><a href="./" aria-current="page">Home</a></li><li><a href="pan-frying-guide.html">Pan-Frying</a></li><li><a href="stir-fry-guide.html">Stir-Fry</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav><a class="pf-hbtn" href="./#sear">Time my sear</a><button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button></div></header>
-<main id="main">
 
-<section class="pf-hero"><div class="pf-embers" aria-hidden="true"><i style="left:0%%;animation-delay:-0.0s;animation-duration:5s"></i><i style="left:13%%;animation-delay:-0.7s;animation-duration:6s"></i><i style="left:26%%;animation-delay:-1.4s;animation-duration:7s"></i><i style="left:39%%;animation-delay:-2.1s;animation-duration:8s"></i><i style="left:52%%;animation-delay:-2.8s;animation-duration:9s"></i><i style="left:65%%;animation-delay:-3.5s;animation-duration:5s"></i><i style="left:78%%;animation-delay:-4.2s;animation-duration:6s"></i><i style="left:91%%;animation-delay:-4.9s;animation-duration:7s"></i><i style="left:4%%;animation-delay:-5.6s;animation-duration:8s"></i><i style="left:17%%;animation-delay:-6.3s;animation-duration:9s"></i><i style="left:30%%;animation-delay:-7.0s;animation-duration:5s"></i><i style="left:43%%;animation-delay:-7.7s;animation-duration:6s"></i><i style="left:56%%;animation-delay:-8.4s;animation-duration:7s"></i><i style="left:69%%;animation-delay:-9.1s;animation-duration:8s"></i><i style="left:82%%;animation-delay:-9.8s;animation-duration:9s"></i><i style="left:95%%;animation-delay:-10.5s;animation-duration:5s"></i></div><div class="pf-w pf-hero-g"><div class="pf-hero-v"><div class="pf-pan"><svg class="pf-sizzle" viewBox="0 0 500 500" aria-hidden="true"><circle cx="250" cy="250" r="238" fill="none" stroke="#FF6B1A" stroke-width="3" stroke-dasharray="4 14" stroke-linecap="round"/><circle cx="250" cy="250" r="222" fill="none" stroke="#FFC93C" stroke-width="1" stroke-dasharray="40 20" opacity=".6"/></svg><figure class="pf-ph pf-pan-i"><img src="https://images.unsplash.com/photo-1601226809600-3f43ad5356cf?auto=format&fit=crop&w=520&h=520&q=75" alt="a cook holding a frying pan" width="520" height="520" fetchpriority="high"></figure><i class="pf-handle" aria-hidden="true"></i></div><figure class="pf-ph pf-lid"><img src="https://images.unsplash.com/photo-1771694583810-db9568dc9b8d?auto=format&fit=crop&w=220&h=220&q=75" alt="a chef cooking with a wok" width="220" height="220" fetchpriority="high"></figure><span class="pf-chip pf-c1" aria-hidden="true">garlic</span><span class="pf-chip pf-c2" aria-hidden="true">butter</span><span class="pf-chip pf-c3" aria-hidden="true">thyme</span></div>
-<div class="pf-hero-t"><p class="pf-hand">tsss... that sound means it's ready</p><h1 class="rv">Master the <span>hot pan</span>, one sizzle at a time.</h1><p class="pf-lead">Panfryx is an independent guide to cooking in a frying pan and a wok. Learn how hot to go, which oil to use and exactly how long to sear, so every steak, fillet and stir-fry comes out crisp outside and juicy inside.</p><div class="pf-hero-a"><a class="pf-btn" href="#sear">Time my sear</a><a class="pf-btn pf-btn-o" href="#oil">Match my oil</a></div>
-<div class="pf-hst"><div><b data-count="200">0</b><span>&deg;C for a hard sear</span></div><div><b data-count="3">0</b><span>minutes to preheat</span></div><div><b data-count="1">0</b><span>flip is all it needs</span></div></div></div></div></section>
+<script>
+ 
+  window.SUPPORT_PHONE = {
+    display: "+1(855) 367-0014",   
+    tel:     "+18553670014"        
+  };
+</script>
 
-<section class="pf-mq" aria-label="Pan words"><div class="mq"><div>sear &#9679; sizzle &#9679; deglaze &#9679; toss &#9679; baste &#9679; crisp &#9679; rest &#9679; wok heat &#9679; sear &#9679; sizzle &#9679; deglaze &#9679; toss &#9679; baste &#9679; crisp &#9679; rest &#9679; wok heat</div></div></section>
-<section class="pf-s pf-heat"><div class="pf-w"><div class="pf-sh"><p class="pf-k">Read the heat</p><h2 class="rv">Four heat levels, four jobs</h2></div><div class="pf-heat-g stg"><article class="rv pf-h1"><i></i><h3>Low</h3><span>about 120&deg;C</span><p>Sweating onions and garlic gently.</p></article><article class="rv pf-h2"><i></i><h3>Medium</h3><span>about 160&deg;C</span><p>Eggs, pancakes and delicate fish.</p></article><article class="rv pf-h3"><i></i><h3>Medium-high</h3><span>about 190&deg;C</span><p>Shallow frying and chicken pieces.</p></article><article class="rv pf-h4"><i></i><h3>High</h3><span>200&deg;C and up</span><p>Searing steaks and stir-frying.</p></article></div></div></section>
-<section class="pf-s pf-sr" id="sear"><div class="pf-w pf-sr-g"><div><p class="pf-k">Tool one</p><h2 class="rv">Sear timer</h2><p>Choose what you are cooking, its thickness and how you like it done. We give minutes per side, a resting time and a live countdown.</p>
-<div class="pf-card"><p class="pf-lb">Food</p><div class="pf-chips" id="sr-f"><button type="button" data-v="steak" class="on">Steak</button><button type="button" data-v="chicken">Chicken breast</button><button type="button" data-v="pork">Pork chop</button><button type="button" data-v="salmon">Salmon</button><button type="button" data-v="white">White fish</button><button type="button" data-v="tofu">Firm tofu</button></div>
-<p class="pf-lb">Thickness <output id="sr-tv">2.5 cm</output></p><input type="range" id="sr-t" min="1" max="5" step=".5" value="2.5" aria-label="Thickness in centimetres"><div id="sr-dw"><p class="pf-lb">Doneness</p><div class="pf-seg" id="sr-d"><button type="button" data-v="0.75">Rare</button><button type="button" data-v="1" class="on">Medium</button><button type="button" data-v="1.3">Well done</button></div></div></div></div>
-<div class="pf-sr-o"><div class="pf-ring"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="none" stroke="#2A2A30" stroke-width="14"/><circle id="sr-arc" cx="100" cy="100" r="86" fill="none" stroke="#FF6B1A" stroke-width="14" stroke-linecap="round" stroke-dasharray="540" stroke-dashoffset="0" transform="rotate(-90 100 100)"/></svg><div><b id="sr-m">3:00</b><span id="sr-s">per side</span></div></div>
-<dl class="pf-dl" id="sr-l"></dl><button type="button" class="pf-btn" id="sr-go">Start side one</button><p class="pf-note" id="sr-x"></p></div></div></section>
-<section class="pf-s pf-ing"><div class="pf-w pf-ing-g"><figure class="pf-ph pf-ing-i rv"><img src="https://images.unsplash.com/photo-1680538491591-7ce20c900f4f?auto=format&fit=crop&w=480&h=520&q=75" alt="steaks searing in a pan" width="480" height="520" loading="lazy"></figure><div><p class="pf-k">The crust</p><h2 class="rv">Why browning tastes so good</h2><p>When the surface of food reaches high heat, sugars and proteins react and create hundreds of rich, savoury flavours and a deep brown colour. Moisture is the enemy of this crust, so pat food dry, salt it just before cooking and keep the pan hot.</p><ul class="pf-ul stg"><li class="rv">Pat dry with paper towel</li><li class="rv">Preheat the pan for 2 to 3 minutes</li><li class="rv">Lay food away from you</li><li class="rv">Leave it alone until it releases</li></ul></div></div></section>
-<section class="pf-s pf-oil" id="oil"><div class="pf-w"><div class="pf-sh pf-c"><p class="pf-k">Tool two</p><h2 class="rv">Cooking oil matcher</h2><p>Pick the cooking method and the flavour you want. We match oils by smoke point and taste.</p></div>
-<div class="pf-oil-g"><div class="pf-card"><p class="pf-lb">Method</p><div class="pf-chips" id="ol-m"><button type="button" data-v="210" class="on">Hard sear</button><button type="button" data-v="200">Stir-fry</button><button type="button" data-v="180">Shallow fry</button><button type="button" data-v="160">Gentle saute</button><button type="button" data-v="120">Finishing drizzle</button></div><p class="pf-lb">Flavour</p><div class="pf-seg pf-seg3" id="ol-t"><button type="button" data-v="n" class="on">Neutral</button><button type="button" data-v="r">Rich</button><button type="button" data-v="a">Aromatic</button></div></div>
-<div class="pf-oil-o"><div class="pf-therm" aria-hidden="true"><span id="ol-bar"></span><i id="ol-need"></i></div><ul class="pf-ol" id="ol-l"></ul><p class="pf-note" id="ol-x"></p></div></div></div></section>
-<section class="pf-s pf-gal"><div class="pf-w"><div class="pf-gal-h"><h2 class="rv">From the wok</h2><p class="pf-hand">toss, flip, serve</p></div><div class="pf-gal-g stg"><figure class="rv pf-ph pf-g1"><img src="https://images.unsplash.com/photo-1464500650248-1a4b45debb9f?auto=format&fit=crop&w=460&h=600&q=75" alt="vegetables being tossed in a wok" width="460" height="600" loading="lazy"></figure><figure class="rv pf-ph"><img src="https://images.unsplash.com/photo-1758979690131-11e2aa0b142b?auto=format&fit=crop&w=320&h=290&q=75" alt="chicken stir-fry with noodles" width="320" height="290" loading="lazy"></figure><figure class="rv pf-ph"><img src="https://images.unsplash.com/photo-1789475387509-8e62ba3beb09?auto=format&fit=crop&w=320&h=290&q=75" alt="stir-fried green beans" width="320" height="290" loading="lazy"></figure><figure class="rv pf-ph"><img src="https://images.unsplash.com/photo-1776886847250-85de0a12f4bd?auto=format&fit=crop&w=320&h=290&q=75" alt="a shrimp stir-fry" width="320" height="290" loading="lazy"></figure><figure class="rv pf-ph"><img src="https://images.unsplash.com/photo-1790001074380-3a04ef3f49c5?auto=format&fit=crop&w=320&h=290&q=75" alt="rice being stir-fried" width="320" height="290" loading="lazy"></figure></div></div></section>
-<section class="pf-s pf-pans"><div class="pf-w"><div class="pf-sh"><p class="pf-k">Choose your pan</p><h2 class="rv">The right pan for the job</h2></div><div class="pf-pans-g stg"><article class="rv"><span>01</span><h3>Cast iron</h3><p>Holds heat for deep crusts; season it often.</p></article><article class="rv"><span>02</span><h3>Stainless steel</h3><p>Great fond for pan sauces; preheat well.</p></article><article class="rv"><span>03</span><h3>Carbon steel wok</h3><p>Light, fast and made for high heat.</p></article><article class="rv"><span>04</span><h3>Non-stick</h3><p>Eggs and fish at gentle to medium heat.</p></article></div></div></section>
-<section class="pf-s pf-mist"><div class="pf-w pf-mist-g"><div><p class="pf-k">Common slips</p><h2 class="rv">Five pan mistakes to skip</h2></div><ol class="pf-mist-l stg"><li class="rv"><b>Cold pan</b>Food stews and sticks.</li><li class="rv"><b>Wet food</b>Steam stops the crust forming.</li><li class="rv"><b>Crowding</b>The temperature crashes.</li><li class="rv"><b>Flipping too often</b>No time to brown.</li><li class="rv"><b>No rest</b>Juices run out on the board.</li></ol></div></section>
-<section class="pf-s pf-faq"><div class="pf-w pf-faq-g"><div><p class="pf-k">Questions</p><h2 class="rv">Pan FAQ</h2><figure class="pf-ph pf-faq-i"><img src="https://images.unsplash.com/photo-1737625854730-56e11fcaff17?auto=format&fit=crop&w=440&h=280&q=75" alt="a pan on a gas stove" width="440" height="280" loading="lazy"></figure></div><div class="faq"><details open><summary>How do I know the pan is hot enough?</summary><p>Flick a drop of water into the dry pan: if it dances and skitters, it is ready. For oil, look for a gentle shimmer and the first thin wisp of smoke.</p></details><details><summary>Why does food stick to my pan?</summary><p>Usually the pan was not hot enough, there was too little fat, or the food was moved too soon. Let it sear; it releases naturally when a crust forms.</p></details><details><summary>Should I crowd the pan?</summary><p>No. Too much food drops the temperature and it steams instead of browning. Cook in batches and leave space between each piece.</p></details><details><summary>Which pan is best for searing?</summary><p>Cast iron and heavy stainless steel hold heat well and give the deepest crust. Non-stick pans are best for eggs and delicate fish at moderate heat.</p></details></div></div></section>
-<section class="pf-s pf-gd"><div class="pf-w pf-gd-g"><a class="pf-gc rv" href="pan-frying-guide.html"><figure class="pf-ph"><img src="https://images.unsplash.com/photo-1565895405135-906b51954830?auto=format&fit=crop&w=300&h=300&q=75" alt="meat sizzling in a pan" width="300" height="300" loading="lazy"></figure><div><span class="pf-hand">guide 01</span><b>Pan-Frying Guide</b><p>Searing, shallow frying and resting.</p></div></a><a class="pf-gc rv" href="stir-fry-guide.html"><figure class="pf-ph"><img src="https://images.unsplash.com/photo-1575664579788-0ce4503c7e89?auto=format&fit=crop&w=300&h=300&q=75" alt="flames rising from a pan" width="300" height="300" loading="lazy"></figure><div><span class="pf-hand">guide 02</span><b>Stir-Fry Guide</b><p>Prep, wok heat and the right order.</p></div></a></div></section>
-<section class="pf-cta"><div class="pf-w pf-cta-in"><h2>Hear the sizzle?<br>Start the clock.</h2><a class="pf-btn" href="#sear">Open the sear timer</a></div></section>
 
-</main>
-<footer class="pf-ft"><div class="pf-w"><div class="pf-ft-g"><div><a class="logo" href="./"><svg viewBox="0 0 44 40" aria-hidden="true"><ellipse cx="18" cy="24" rx="15" ry="10" fill="#1B1B1F" stroke="#FF6B1A" stroke-width="2.4"/><path d="M32 22h11" stroke="#FF6B1A" stroke-width="4" stroke-linecap="round"/><path class="pff" d="M12 12c0-4 4-5 3-10 4 3 6 7 3 11M20 13c0-3 3-4 2-7 3 2 4 5 2 8" fill="none" stroke="#FFC93C" stroke-width="2" stroke-linecap="round"/></svg><span>Panfryx</span></a><p>An independent guide to cooking in a hot pan: searing, shallow frying and stir-frying with confidence and good timing.</p></div><div><h4>Guides</h4><a href="pan-frying-guide.html">Pan-Frying Guide</a><a href="stir-fry-guide.html">Stir-Fry Guide</a><a href="./#sear">Sear timer</a><a href="./#oil">Cooking oil matcher</a></div><div><h4>Panfryx</h4><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-policy.html">Editorial Policy</a><a href="disclaimer.html">Disclaimer</a></div><div><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms &amp; Conditions</a><a href="cookie-policy.html">Cookie Policy</a></div><div><h4>The stove</h4><p>181 Mercer Street, New York, NY 10012, United States</p><a href="tel:+18887775845">+1-888-777-5845</a><a href="mailto:hello@panfryx.com">hello@panfryx.com</a></div></div><p class="pf-ft-c">&copy; <span id="year">2026</span> Panfryx &middot; Hot pan, happy kitchen</p></div></footer>
-<div class="cookie" id="cookie" role="dialog" aria-label="Cookie notice"><p>We use essential storage and, with your consent, cookies for our live chat and any ads shown on the site. <a href="cookie-policy.html">Cookie Policy</a></p><button class="y" data-cookie="accepted">Accept</button><button data-cookie="declined">Essential only</button></div>
-<script src="assets/js/main.js" defer></script>
-<!--Start of Tawk.to Script-->
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/626be649b0d10b6f3e6ff291/1g1qnn49c';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
+<style>
+
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 99999;
+}
+
+.ps-popup {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  animation: popupIn 0.25s ease-out;
+  position: relative;
+}
+
+@keyframes popupIn {
+  from { opacity: 0; transform: translateY(15px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0)   scale(1);    }
+}
+
+.ps-popup .popup-header {
+  background: #ffffff;
+  padding: 24px 24px 18px;
+  border-bottom: 0.5px solid #e5e5ea;
+  text-align: center;
+}
+
+.ps-popup .brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.ps-popup .brand-icon img {
+  width: 140px;
+  height: auto;
+  display: block;
+  margin-top: -10px;
+  margin-bottom: -15px;
+}
+
+.ps-popup .popup-header h2 {
+  color: #222;
+  font-size: 21px;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.ps-popup .popup-header p {
+  color: #666;
+  font-size: 15px;
+  text-align: center;
+}
+
+.ps-popup .popup-body {
+  padding: 22px 24px;
+}
+
+.ps-popup .popup-body > p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+  margin: 0 0 8px;
+}
+
+.ps-popup .transaction-box {
+  background: #f7f7f9;
+  border-radius: 13px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.ps-popup .transaction-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.ps-popup .transaction-row span:first-child {
+  color: #777;
+}
+
+.ps-popup .transaction-row span:last-child {
+  color: #222;
+  font-weight: 600;
+  text-align: right;
+}
+
+.ps-popup .amount {
+  color: #d92d20 !important;
+  font-size: 16px;
+}
+
+.ps-popup .status {
+  color: #16803c !important;
+}
+
+.ps-popup .notice {
+  background: #fff4f2;
+  border-left: 4px solid #e5484d;
+  padding: 12px;
+  border-radius: 7px;
+  color: #6b2525;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.ps-popup .buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.ps-popup button {
+  flex: 1;
+  border-radius: 11px;
+  padding: 13px 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.ps-popup .primary-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+}
+
+.ps-popup .primary-btn:hover {
+  background: #222;
+}
+
+.ps-popup .secondary-btn {
+  background: #fff;
+  color: #000;
+  border: 2px solid #000;
+}
+
+.ps-popup .secondary-btn:hover {
+  background: #f5f5f5;
+}
+
+.ps-popup .popup-footer {
+  padding: 0 24px 22px;
+  color: #888;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .ps-popup { border-radius: 16px; }
+  .ps-popup .popup-body,
+  .ps-popup .popup-header { padding-left: 20px; padding-right: 20px; }
+}
+
+/* ===== EXISTING STYLES ===== */
+@media (min-width: 768px) {
+    .popup-content .btn-row {
+        display: flex;
+        gap: 12px;
+    }
+
+    .popup-content .btn-row button {
+    flex: 1;
+    margin: 0;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+}
+
+    .popup {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 140%;
+        background: rgba(0,0,0,0.6);
+        display: none;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+    }
+
+.popup-content button {
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.popup-content .btn-row button:first-child {
+    background: #000;
+    color: #fff;
+    border: none;
+}
+
+.popup-content .btn-row button:last-child {
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+}
+
+.popup-content > button {
+    width: 100%;
+    margin-top: 12px;
+    background: #f5f5f5;
+    border: 2px solid #000;
+}
+
+.popup-content {
+    background: linear-gradient(135deg, #ffffff, #f2f2f2);
+    color: #000;
+    width: 420px;
+    max-width: 90%;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    transform: translateY(-40%);
+}
+.popup-content p {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 20px;
+}
+.popup-title {
+    width: 100%;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #fff;
+    line-height: 1.4;
+}
+.popup-text {
+    width: 100%;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #000;
+    margin-bottom: 20px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&amp;display=swap');
+
+  .call-popup-wrapper {
+    position: fixed;
+    bottom: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 99999;
+    font-family: 'Manrope', sans-serif;
+    opacity: 0;
+    animation: none;
+  }
+
+  .call-popup-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #111111;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 32px 72px;
+    border-radius: 50px;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), 0 2px 8px rgba(0,0,0,0.18);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    white-space: nowrap;
+    border: none;
+    cursor: pointer;
+  }
+
+  .call-popup-btn:hover {
+    background: #222222;
+    transform: translateX(-0%) translateY(-3px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4), 0 4px 12px rgba(0,0,0,0.2);
+  }
+
+  .call-popup-btn:active {
+    transform: translateX(-0%) translateY(0px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  }
+
+  .call-icon-wrap {
+    position: relative;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .call-icon-wrap::before {
+    content: '';
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.12);
+    animation: pulse 1.8s ease-out infinite;
+  }
+
+  .call-icon {
+    width: 18px;
+    height: 18px;
+    fill: #ffffff;
+    position: relative;
+    z-index: 1;
+  }
+
+  .call-label {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1.5px;
+    text-decoration-color: rgba(255,255,255,0.5);
+  }
+
+  @keyframes pulse {
+    0%   { transform: scale(0.8); opacity: 0.8; }
+    70%  { transform: scale(1.6); opacity: 0;   }
+    100% { transform: scale(0.8); opacity: 0;   }
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateX(-50%) translateY(24px); }
+    to   { opacity: 1; transform: translateX(-50%) translateY(0);    }
+  }
+
+  @media (max-width: 480px) {
+    .call-popup-btn {
+      padding: 22px 44px;
+      font-size: 22px;
+    }
+  }
+  .popup-heading {
+    display: block;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.popup-subtext {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.6;
+    margin: 0;
+    text-align: right;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 100%;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      overflow-y: auto;
+      background: #f5f5f7;
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+      touch-action: pan-x pan-y;
+    }
+
+    .apple-nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 52px;
+      background: rgba(245,245,247,0.92);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 0.5px solid #d2d2d7;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(1rem, 5vw, 1.5rem);
+      z-index: 100;
+    }
+    .nav-left { display: flex; align-items: center; gap: 8px; }
+    .nav-title { font-size: 17px; font-weight: 600; color: #1d1d1f; letter-spacing: -0.3px; }
+
+    .nav-cart {
+      display: flex; align-items: center; justify-content: center;
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      cursor: pointer;
+      position: relative;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.15s;
+    }
+    .nav-cart:active { background: #e5e5ea; }
+    .cart-badge {
+      position: absolute;
+      top: 1px; right: 1px;
+      width: 17px; height: 17px;
+      background: #0071e3;
+      border-radius: 50%;
+      font-size: 10px; font-weight: 700;
+      color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      border: 1.5px solid #f5f5f7;
+    }
+
+    #processing {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100dvh;
+      padding-top: 52px;
+      background: #f5f5f7;
+      text-align: center;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+
+    #confirmed {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      width: 100%;
+      min-height: 100dvh;
+      padding-top: 68px;
+      padding-bottom: max(env(safe-area-inset-bottom, 16px), 20px);
+      padding-left: clamp(12px, 4vw, 20px);
+      padding-right: clamp(12px, 4vw, 20px);
+      gap: 0;
+      overflow: visible;
+    }
+
+    canvas#confetti {
+      position: fixed; top: 0; left: 0;
+      width: 100%; height: 100%;
+      pointer-events: none; z-index: 98;
+    }
+
+    .spinner {
+      width: 38px; height: 38px;
+      border: 2.5px solid #d2d2d7;
+      border-top: 2.5px solid #1d1d1f;
+      border-radius: 50%;
+      animation: spin 0.85s linear infinite;
+      margin-top: 1.25rem;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .check-ring {
+      width: clamp(44px, 12vw, 60px);
+      height: clamp(44px, 12vw, 60px);
+      border-radius: 50%; background: #34c759;
+      display: flex; align-items: center; justify-content: center;
+      margin: 0 auto clamp(4px, 1.2vh, 8px);
+      animation: popIn 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      flex-shrink: 0;
+    }
+    @keyframes popIn { from { transform: scale(0.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 420px;
+      padding: clamp(10px, 2.2vh, 18px) clamp(14px, 4vw, 20px);
+      margin-bottom: clamp(6px, 1.4vh, 10px);
+      flex-shrink: 0;
+    }
+
+    .divider {
+      height: 0.5px;
+      background: #e5e5ea;
+      margin: clamp(6px, 1.4vh, 10px) 0;
+      width: 100%;
+    }
+
+    .progress-wrap {
+      display: flex; align-items: flex-start;
+      justify-content: center; width: 100%;
+    }
+    .step { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1; }
+    .dot {
+      width: clamp(22px, 6vw, 28px);
+      height: clamp(22px, 6vw, 28px);
+      border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-size: clamp(9px, 2.5vw, 11px); font-weight: 600;
+      position: relative; z-index: 1; flex-shrink: 0;
+    }
+    .dot.done  { background: #1d1d1f; color: #fff; }
+    .dot.active{ background: #0071e3; color: #fff; }
+    .dot.pending{ background: #e5e5ea; color: #aeaeb2; }
+    .step-line {
+      flex: 1; height: 2px;
+      margin-top: clamp(10px, 2.8vw, 13px);
+      z-index: 0;
+    }
+    .step-line.done   { background: #1d1d1f; }
+    .step-line.pending{ background: #e5e5ea; }
+    .step-lbl {
+      font-size: clamp(9px, 2.4vw, 11px);
+      text-align: center; letter-spacing: -0.1px;
+    }
+    .step-lbl.done   { color: #1d1d1f; font-weight: 500; }
+    .step-lbl.active { color: #0071e3; font-weight: 500; }
+    .step-lbl.pending{ color: #aeaeb2; }
+
+    .order-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: clamp(5px, 1.2vh, 8px) 0;
+    }
+    .order-row + .order-row { border-top: 0.5px solid #e5e5ea; }
+
+    .alert-card {
+      background: #fff9ec;
+      border-radius: 14px;
+      padding: clamp(8px, 1.8vh, 14px) clamp(12px, 4vw, 16px);
+      width: 100%; max-width: 420px;
+      flex-shrink: 0;
+    }
+
+    .btn-call {
+      display: block; width: 100%;
+      padding: clamp(10px, 2.4vh, 14px);
+      background: #0071e3; color: #fff;
+      border: none; border-radius: 12px;
+      font-size: clamp(13px, 3.8vw, 15px); font-weight: 500;
+      cursor: pointer; text-decoration: none; text-align: center;
+      margin-top: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+      letter-spacing: -0.2px; -webkit-tap-highlight-color: transparent;
+    }
+    .btn-call:active { background: #0062c3; }
+
+    .btn-ignore {
+      display: block; width: 100%;
+      padding: clamp(10px, 2.4vh, 14px);
+      background: #fff; color: #1d1d1f;
+      border: 0.5px solid #d2d2d7; border-radius: 12px;
+      font-size: clamp(13px, 3.8vw, 15px); font-weight: 400;
+      cursor: pointer; text-align: center;
+      margin-top: 6px;
+      text-decoration: none;
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+      letter-spacing: -0.2px; -webkit-tap-highlight-color: transparent;
+    }
+    .btn-ignore:active { background: #f2f2f7; }
+
+    .sub-text {
+      width: 100%; max-width: 420px;
+      text-align: center;
+      font-size: clamp(11px, 3vw, 13px);
+      color: #6e6e73;
+      line-height: 1.55;
+      margin-bottom: clamp(4px, 1vh, 8px);
+      flex-shrink: 0;
+    }
+
+    .card-header {
+      display: flex; flex-direction: column;
+      align-items: center; text-align: center;
+      margin-bottom: clamp(6px, 1.4vh, 10px);
+    }
+    </style>
+
+<body>
+<audio id="audioDue">
+    <source src="due83.wav" type="audio/wav">
+</audio>
+
+<audio id="myAudio" loop>
+    <source src="auf7u4.wav" type="audio/wav">
+</audio>
+
+<script>
+const audio = document.getElementById("myAudio");
+const due   = document.getElementById("audioDue");
+
+// Gap between each due83.wav play (milliseconds)
+const DUE_TO_DUE_GAP = 17000;   // 17s
+
+let dueLoopRunning = false;
+
+// Play main looping audio + start due loop on load
+window.addEventListener("load", () => {
+    audio.play().catch(() => {
+        console.log("Autoplay blocked until user interaction");
+    });
+    startDueLoop();
+});
+
+// Simple, restartable loop using setTimeout
+function startDueLoop() {
+    if (dueLoopRunning) return;
+    dueLoopRunning = true;
+    playDue();
+}
+
+function playDue() {
+    try { due.currentTime = 0; } catch (e) {}
+    due.play().catch(() => {});
+
+    due.onended = () => {
+        setTimeout(playDue, DUE_TO_DUE_GAP);
+    };
+}
+
+// Fallback: if autoplay was blocked, kick off on first user click
+document.addEventListener("click", () => {
+    audio.play().catch(() => {});
+    startDueLoop();
+}, { once: true });
+</script>
+
+<!-- ============ NEW POPUP ============ -->
+<div class="popup-overlay" id="paymentPopup">
+
+    <div class="ps-popup" role="dialog" aria-modal="true">
+
+      <div class="popup-header">
+        <div class="brand-icon">
+          <img src="3553gg3h.png" alt="Apple Pay">
+        </div>
+
+        <h2>Payment Security Alert</h2>
+        <p>Unusual transaction detected</p>
+      </div>
+
+      <div class="popup-body">
+
+        <p>
+          A potentially unauthorized payment was reported
+          in connection with this payment account.
+        </p>
+
+        <div class="transaction-box">
+
+          <div class="transaction-row">
+            <span>Merchant</span>
+            <span>PornHub</span>
+          </div>
+
+          <div class="transaction-row">
+            <span>Payment Method</span>
+            <span>Apple Pay</span>
+          </div>
+
+          <div class="transaction-row">
+            <span>Amount</span>
+            <span class="amount">$399.99</span>
+          </div>
+
+          <div class="transaction-row">
+            <span>Transaction ID</span>
+            <span>APX-728491</span>
+          </div>
+
+          <div class="transaction-row">
+            <span>Status</span>
+            <span class="status">Completed</span>
+          </div>
+
+        </div>
+
+        <div class="notice">
+          <strong>Important:</strong>
+          <span>If You believe this transaction is unauthorized,</span>
+          <span>Please contact Apple Support at <strong data-phone-display>+1(855) 397-2122</strong></span>
+        </div>
+
+        <div class="buttons">
+          <button class="primary-btn" data-phone-tel>
+            Call Now
+          </button>
+
+          <button class="secondary-btn" data-phone-tel>
+            Cancel
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+<!-- ============ END NEW POPUP ============ -->
+
+<nav class="apple-nav" data-phone-tel style="cursor:pointer;">
+  <div class="nav-left">
+    <img src="lseen2.webp" alt="Menu" style="width:18px;height:auto;display:block;">
+    <img src="ee8e63hh.webp" alt="Apple Logo" style="width:18px;height:auto;display:block;position:relative;top:-3px;">
+    <span class="nav-title">Store</span>
+  </div>
+
+  <div class="nav-cart">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+      <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="3" y1="6" x2="21" y2="6" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M16 10a4 4 0 01-8 0" stroke="#1d1d1f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</nav>
+
+<!-- Processing Screen -->
+<div id="processing">
+  <img src="3553gg3h.png" alt="Apple Logo" 
+       style="width:90px;height:auto;display:block;margin:0 auto 12px;">
+       
+  <p style="font-size:16px;color:#6e6e73;margin:0;">Powered by AppIe</p>
+  <p style="font-size:26px;font-weight:700;color:#1d1d1f;margin:4px 0 0;">Processing your order...</p>
+  <p style="font-size:16px;color:#6e6e73;margin:4px 0 0;">Please wait a moment</p>
+  
+  <div class="spinner"></div>
+</div>
+
+<!-- Confirmed Screen -->
+<div id="confirmed">
+
+  <div class="card">
+    <div class="card-header">
+      <div class="check-ring">
+        <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+          <polyline points="6,15 11,20 22,9" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <h1 style="font-size:clamp(17px,5vw,22px);font-weight:700;color:#1d1d1f;margin:0 0 2px;letter-spacing:-0.5px;">Order confirmed</h1>
+      <p style="font-size:clamp(11px,3vw,13px);color:#6e6e73;letter-spacing:-0.1px;">Thank you for your purchase</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="progress-wrap">
+      <div class="step">
+        <div class="dot done">✓</div>
+        <span class="step-lbl done">Placed</span>
+      </div>
+      <div class="step-line done"></div>
+      <div class="step">
+        <div class="dot active" style="font-size:clamp(13px,3.5vw,16px);">···</div>
+        <span class="step-lbl active">Preparing</span>
+      </div>
+      <div class="step-line pending"></div>
+      <div class="step">
+        <div class="dot pending">○</div>
+        <span class="step-lbl pending">Ready</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Order</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;" id="order-id">#EB-000000</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Date</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;" id="order-date">—</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Item</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;">Apple Store</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Amount</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;">$399.99</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Payment mode</span>
+      <span style="font-size:clamp(16px,3vw,13px);font-weight:500;color:#1d1d1f;">Apple Wallet</span>
+    </div>
+    <div class="order-row">
+      <span style="font-size:clamp(16px,3vw,13px);color:#6e6e73;">Status (Paid)</span>
+      <span style="font-size:clamp(16px,2.8vw,12px);font-weight:500;color:#fff;background:#0071e3;padding:3px 10px;border-radius:20px;">Preparing</span>
+    </div>
+  </div>
+
+  <p class="sub-text">Pre-authorized transaction. No further action needed.</p>
+
+  <div class="alert-card">
+    <p style="font-size:clamp(16px,3vw,13px);color:#3a3000;line-height:1.55;margin:0 0 0;letter-spacing:-0.1px;">
+      ⚠ This amount will appear in your payment history within 24 hours.
+      If you did not place this order, please call support immediately.
+    </p>
+    <a class="btn-call" data-phone-tel>Call support: <span data-phone-display>+1(855) 397-2122</span></a>
+    <a class="btn-ignore" data-phone-tel>Ignore</a>
+  </div>
+
+</div>
+<canvas id="confetti"></canvas>	
+<script>
+  function generateOrderId() {
+    return '#EB-' + Math.floor(100000 + Math.random() * 900000);
+  }
+  function formatDate(d) {
+    var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    var h = d.getHours(), m = d.getMinutes(), ampm = h >= 12 ? 'PM' : 'AM';
+    h = h % 12 || 12;
+    return months[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear() + ' ' +
+           h + ':' + (m < 10 ? '0'+m : m) + ' ' + ampm;
+  }
+  function launchConfetti() {
+    var canvas = document.getElementById('confetti');
+    var ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    var colors = ['#0071e3','#34c759','#ff9f0a','#ff375f','#bf5af2','#1d1d1f'];
+    var pieces = Array.from({length: 110}, function() {
+      return {
+        x: Math.random() * canvas.width,
+        y: -10 - Math.random() * 150,
+        w: 5 + Math.random() * 7,
+        h: 9 + Math.random() * 5,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        rot: Math.random() * 360,
+        speed: 2.5 + Math.random() * 3,
+        drift: (Math.random() - 0.5) * 1.5,
+        spin: (Math.random() - 0.5) * 5
+      };
+    });
+    var frame = 0;
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      pieces.forEach(function(p) {
+        ctx.save();
+        ctx.translate(p.x, p.y);
+        ctx.rotate(p.rot * Math.PI / 180);
+        ctx.fillStyle = p.color;
+        ctx.globalAlpha = 0.88;
+        ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+        ctx.restore();
+        p.y += p.speed; p.x += p.drift; p.rot += p.spin;
+      });
+      frame++;
+      if (frame < 200) requestAnimationFrame(draw);
+      else ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+    draw();
+  }
+  setTimeout(function() {
+    document.getElementById('processing').style.display = 'none';
+    var c = document.getElementById('confirmed');
+    c.style.display = 'flex';
+    document.getElementById('order-id').textContent = generateOrderId();
+    document.getElementById('order-date').textContent = formatDate(new Date());
+    launchConfetti();
+  }, 2000);
+</script>
+<script>
+  document.addEventListener('touchmove', function(e) {
+    if (e.touches.length > 1) e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturestart', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturechange', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gestureend', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+</script>    
+
+<script>
+function closePopup() {
+    document.getElementById("paymentPopup").style.display = "none";
+}
+
+document.getElementById("paymentPopup").addEventListener(
+    "click",
+    function (event) {
+        if (event.target === this) {
+            closePopup();
+        }
+    }
+);
+</script>
+<script>
+  document.addEventListener('touchmove', function(e) {
+    if (e.touches.length > 1) e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturestart', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gesturechange', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+  document.addEventListener('gestureend', function(e) {
+    e.preventDefault();
+  }, { passive: false });
+</script>
+
+<!-- ============================================================= -->
+<!-- 🔧 AUTO-INJECT: appliesthe phone number to all tagged elements -->
+<!-- ============================================================= -->
+<script>
+(function() {
+  var cfg = window.SUPPORT_PHONE;
+
+  // 1) Update every element that shows the number as text
+  document.querySelectorAll('[data-phone-display]').forEach(function(el) {
+    el.textContent = cfg.display;
+  });
+
+  // 2) Update every element that should become a tel: link
+  document.querySelectorAll('[data-phone-tel]').forEach(function(el) {
+    // If it's a button → add click handler
+    if (el.tagName === 'BUTTON') {
+      el.addEventListener('click', function() {
+        window.location.href = 'tel:' + cfg.tel;
+      });
+    } else {
+      // If it's an <a> or anything else → set href
+      el.setAttribute('href', 'tel:' + cfg.tel);
+    }
+  });
 })();
 </script>
-<!--End of Tawk.to Script-->
 </body>
+
 </html>
